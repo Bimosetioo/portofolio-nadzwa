@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nadzwa Aulia | Portfolio</title>
+    <meta name="description" content="Portfolio Website Nadzwa Aulia - Mahasiswa Sistem Informasi Universitas Gunadarma dengan minat di bidang teknologi, desain, komunikasi, dan organisasi.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-theme"> <!-- Diubah menjadi light-theme default -->
+    <!-- Background Canvas/Spheres for Dynamic Visuals -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-glow bg-glow-3"></div>
+
+    <!-- Header Navigation -->
+    <header class="main-header">
+        <div class="nav-container">
+            <a href="#home" class="logo" id="nav-logo">
+                <span class="logo-accent">✿</span> Nadzwa Aulia
+            </a>
+            <nav class="navbar" id="navbar">
+                <a href="#home" class="nav-link active" data-section="home">Home</a>
+                <a href="#about" class="nav-link" data-section="about">About</a>
+                <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+                <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+                <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon theme-icon-dark" style="display: none;"></i>
+                    <i class="fa-solid fa-sun theme-icon-light"></i>
+                </button>
+                <button class="mobile-nav-toggle" aria-label="Toggle Menu" id="mobile-toggle">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <div class="hero-badge reveal">
+                    <span class="pulse-dot"></span>
+                    <span>Ready for Internship Opportunities</span>
+                </div>
+                <h1 class="hero-title reveal">
+                    Hi, I am <br> <span class="gradient-text">Nadzwa Aulia</span>
+                </h1>
+                <h2 class="hero-subtitle reveal">
+                    Information Systems Student & Creative Thinker
+                </h2>
+                <p class="hero-description reveal">
+                    Mahasiswa Sistem Informasi semester 4 di Universitas Gunadarma yang aktif berorganisasi, memiliki minat tinggi di bidang teknologi, desain, komunikasi, dan pengelolaan acara.
+                </p>
+                <div class="hero-actions reveal">
+                    <a href="#contact" class="btn btn-primary" id="btn-hero-contact">
+                        Get In Touch <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#experience" class="btn btn-secondary" id="btn-hero-work">
+                        View Experiences
+                    </a>
+                </div>
+                
+                <!-- Interactivity: Fields of Interest Cards -->
+                <div class="interest-cards-container reveal reveal-delay-2" style="margin-top: 40px; display: flex; gap: 15px; flex-wrap: wrap;">
+                    <span class="interest-tag"><i class="fa-solid fa-shield-halved"></i> Cyber Security</span>
+                    <span class="interest-tag"><i class="fa-solid fa-chart-pie"></i> Data Analyst</span>
+                    <span class="interest-tag"><i class="fa-solid fa-lightbulb"></i> Business Intelligence</span>
+                </div>
+            </div>
+
+            <!-- Hero Image (New Layout) -->
+            <div class="hero-image-wrapper reveal reveal-delay-1">
+                <div class="image-blob-bg"></div>
+                <!-- Menggunakan foto profil -->
+                <img src="profile.jpg" alt="Foto Nadzwa Aulia" class="hero-profile-img" onerror="this.src='https://ui-avatars.com/api/?name=Nadzwa+Aulia&background=f472b6&color=fff&size=512'">
+                
+                <div class="floating-card card-1 glass-panel">
+                    <i class="fa-solid fa-star"></i>
+                    <span>Semester 4</span>
+                </div>
+                <div class="floating-card card-2 glass-panel">
+                    <i class="fa-solid fa-heart"></i>
+                    <span>Creative</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="section-container">
+                <div class="section-header text-center reveal">
+                    <span class="sub-heading">About Me</span>
+                    <h2>Mengenal Saya Lebih Dekat</h2>
+                    <div class="heading-line"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-info-card glass-panel reveal" id="about-info">
+                        <div class="about-avatar-wrapper">
+                            <img src="profile.jpg" alt="Foto Nadzwa Aulia" class="about-profile-img" onerror="this.src='https://ui-avatars.com/api/?name=Nadzwa+Aulia&background=f472b6&color=fff&size=256'">
+                            <div class="avatar-ring"></div>
+                        </div>
+                        <h3>Nadzwa Aulia</h3>
+                        <p class="role-text">Sistem Informasi, Universitas Gunadarma</p>
+                        
+                        <ul class="quick-contact-list">
+                            <li><i class="fa-solid fa-location-dot"></i> Jakarta, Indonesia</li>
+                            <li><i class="fa-solid fa-envelope"></i> nadzwaaulia9@gmail.com</li>
+                            <li><i class="fa-solid fa-phone"></i> +62 858-9274-3283</li>
+                        </ul>
+
+                        <div class="education-timeline">
+                            <h4><i class="fa-solid fa-graduation-cap"></i> Pendidikan</h4>
+                            <div class="education-item">
+                                <span class="edu-year">2024 - Sekarang</span>
+                                <h5>S1 Sistem Informasi</h5>
+                                <p>Universitas Gunadarma</p>
+                                <span class="edu-status">Semester 4 (Aktif)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-text-content reveal" id="about-text">
+                        <h3>Menghubungkan <span class="gradient-text">Teknologi</span>, <span class="gradient-text">Desain</span>, dan <span class="gradient-text">Komunikasi</span></h3>
+                        <p class="about-para">
+                            Sebagai mahasiswa Sistem Informasi, saya menyukai bagaimana teknologi dapat dikombinasikan dengan sentuhan kreativitas visual dan komunikasi yang efektif. Saya aktif dalam kegiatan kepanitiaan dan organisasi kampus, yang melatih saya dalam manajemen waktu, kepemimpinan, dan kerja sama tim.
+                        </p>
+                        <p class="about-para">
+                            Saya percaya bahwa komunikasi yang jelas dan penyajian visual yang menarik adalah kunci keberhasilan sebuah proyek. Dengan keahlian di bidang public speaking, desain konten sederhana di Canva, dan penyusunan presentasi PowerPoint, saya siap membawa nilai tambah dan perspektif yang segar dalam posisi magang yang menantang.
+                        </p>
+
+                        <div class="interest-pill-container">
+                            <span class="interest-pill"><i class="fa-solid fa-server"></i> IT Interest</span>
+                            <span class="interest-pill"><i class="fa-solid fa-palette"></i> Design & Visuals</span>
+                            <span class="interest-pill"><i class="fa-solid fa-users"></i> Communication</span>
+                            <span class="interest-pill"><i class="fa-solid fa-sitemap"></i> Organization</span>
+                        </div>
+
+                        <!-- Mini Stats for Visual Appeal -->
+                        <div class="stats-grid">
+                            <div class="stat-item glass-panel">
+                                <span class="stat-number">4th</span>
+                                <span class="stat-label">Semester</span>
+                            </div>
+                            <div class="stat-item glass-panel">
+                                <span class="stat-number">5+</span>
+                                <span class="stat-label">Projects/Events</span>
+                            </div>
+                            <div class="stat-item glass-panel">
+                                <span class="stat-number">2+</span>
+                                <span class="stat-label">Years Org Exp</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Organization Section -->
+        <section id="experience" class="experience-section section-padding">
+            <div class="section-container">
+                <div class="section-header text-center reveal">
+                    <span class="sub-heading">My Journey</span>
+                    <h2>Pengalaman & Organisasi</h2>
+                    <div class="heading-line"></div>
+                    <p class="section-desc">Klik tab di bawah untuk melihat detail riwayat aktivitas saya</p>
+                </div>
+
+                <!-- Interactive Tab Controls -->
+                <div class="experience-tabs reveal" id="exp-tabs">
+                    <button class="tab-btn active" data-target="org-vol" id="tab-btn-org">
+                        <i class="fa-solid fa-people-group"></i> Organisasi & Volunteer
+                    </button>
+                    <button class="tab-btn" data-target="mc-event" id="tab-btn-mc">
+                        <i class="fa-solid fa-microphone"></i> MC & Kepanitiaan
+                    </button>
+                    <button class="tab-btn" data-target="creative-biz" id="tab-btn-biz">
+                        <i class="fa-solid fa-briefcase"></i> Kreatif & Bisnis
+                    </button>
+                </div>
+
+                <!-- Tab Content Containers -->
+                <div class="tab-content-container reveal" id="exp-content">
+                    
+                    <!-- Tab 1: Organisasi & Volunteer -->
+                    <div class="tab-pane active" id="org-vol">
+                        <div class="experience-cards-grid">
+                            <div class="exp-card glass-panel">
+                                <div class="exp-header">
+                                    <div class="exp-icon"><i class="fa-solid fa-users-gear"></i></div>
+                                    <div class="exp-meta">
+                                        <h3>BEM FIKTI</h3>
+                                        <h4>Divisi Acara HEROES</h4>
+                                        <span class="exp-badge">Volunteer</span>
+                                    </div>
+                                </div>
+                                <ul class="exp-bullets">
+                                    <li>Membantu perencanaan dan pelaksanaan program pengabdian masyarakat secara berkala.</li>
+                                    <li>Berpartisipasi aktif dalam kegiatan edukasi interaktif untuk anak sekolah dasar.</li>
+                                    <li>Menyusun konsep kegiatan kreatif, edukatif, dan menyenangkan bagi anak-anak.</li>
+                                    <li>Berkoordinasi erat dengan anggota tim lintas fungsi untuk memastikan kelancaran acara.</li>
+                                </ul>
+                            </div>
+
+                            <div class="exp-card glass-panel">
+                                <div class="exp-header">
+                                    <div class="exp-icon"><i class="fa-solid fa-bullhorn"></i></div>
+                                    <div class="exp-meta">
+                                        <h3>Hubungan Masyarakat (Humas)</h3>
+                                        <h4>Aktif dalam Organisasi & Humas</h4>
+                                        <span class="exp-badge">Staf Humas</span>
+                                    </div>
+                                </div>
+                                <ul class="exp-bullets">
+                                    <li>Berperan penting dalam menjembatani komunikasi dan koordinasi kegiatan organisasi internal maupun eksternal.</li>
+                                    <li>Membantu menyebarluaskan informasi penting dan mempublikasikan seluruh kegiatan organisasi.</li>
+                                    <li>Menjalin hubungan baik dan komunikasi yang aktif dengan peserta, anggota, serta pemangku kepentingan kegiatan.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab 2: MC & Kepanitiaan -->
+                    <div class="tab-pane" id="mc-event">
+                        <div class="experience-cards-grid">
+                            <div class="exp-card glass-panel">
+                                <div class="exp-header">
+                                    <div class="exp-icon"><i class="fa-solid fa-microphone-lines"></i></div>
+                                    <div class="exp-meta">
+                                        <h3>MC PKKMB Kampus</h3>
+                                        <h4>Pengenalan Kehidupan Kampus Mahasiswa Baru</h4>
+                                        <span class="exp-badge">Master of Ceremony</span>
+                                    </div>
+                                </div>
+                                <ul class="exp-bullets">
+                                    <li>Membawakan jalannya acara kegiatan resmi orientasi kampus di hadapan ribuan peserta PKKMB secara antusias dan komunikatif.</li>
+                                    <li>Mengontrol ritme acara dan menjaga suasana tetap kondusif, aktif, menyenangkan, serta terarah sesuai susunan acara (*rundown*).</li>
+                                </ul>
+                            </div>
+
+                            <div class="exp-card glass-panel">
+                                <div class="exp-header">
+                                    <div class="exp-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
+                                    <div class="exp-meta">
+                                        <h3>MC HIMSI Peduli</h3>
+                                        <h4>Kegiatan Sosial Himpunan Mahasiswa Sistem Informasi</h4>
+                                        <span class="exp-badge">Master of Ceremony</span>
+                                    </div>
+                                </div>
+                                <ul class="exp-bullets">
+                                    <li>Menjadi pembawa acara utama dalam kegiatan bakti sosial dan kemanusiaan HIMSI Peduli.</li>
+                                    <li>Berkoordinasi dengan seluruh jajaran panitia di balik layar secara real-time guna menghadapi penyesuaian agenda acara di lapangan.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab 3: Kreatif & Bisnis -->
+                    <div class="tab-pane" id="creative-biz">
+                        <div class="experience-cards-grid">
+                            <div class="exp-card glass-panel">
+                                <div class="exp-header">
+                                    <div class="exp-icon"><i class="fa-solid fa-palette"></i></div>
+                                    <div class="exp-meta">
+                                        <h3>Freelance Editing & Design</h3>
+                                        <h4>Jasa Kreatif Mandiri</h4>
+                                        <span class="exp-badge">Creative Freelancer</span>
+                                    </div>
+                                </div>
+                                <ul class="exp-bullets">
+                                    <li>Mengedit foto dan merancang konten media sosial yang menarik menggunakan platform Canva.</li>
+                                    <li>Membuat materi presentasi PowerPoint interaktif untuk berbagai kebutuhan akademik maupun profesional.</li>
+                                    <li>Menerima jasa *voice over* (pengisi suara) dan penyuntingan video/audio sederhana.</li>
+                                </ul>
+                            </div>
+
+                            <div class="exp-card glass-panel">
+                                <div class="exp-header">
+                                    <div class="exp-icon"><i class="fa-solid fa-store"></i></div>
+                                    <div class="exp-meta">
+                                        <h3>Usaha / Toko Buah</h3>
+                                        <h4>Manajemen Toko Keluarga</h4>
+                                        <span class="exp-badge">Business Assistant</span>
+                                    </div>
+                                </div>
+                                <ul class="exp-bullets">
+                                    <li>Mengelola pencatatan penjualan harian, inventarisasi stok buah segar, serta proses promosi.</li>
+                                    <li>Melayani pelanggan secara langsung, melatih kemampuan komunikasi interpersonal, dan negosiasi.</li>
+                                    <li>Mengembangkan pemasaran digital sederhana melalui media sosial untuk menjangkau pelanggan lokal.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="section-container">
+                <div class="section-header text-center reveal">
+                    <span class="sub-heading">My Expertise</span>
+                    <h2>Keahlian & Kompetensi</h2>
+                    <div class="heading-line"></div>
+                </div>
+
+                <div class="skills-grid reveal">
+                    
+                    <!-- Creative & Technical Skills -->
+                    <div class="skills-category glass-panel" id="skills-cat-creative">
+                        <h3><i class="fa-solid fa-laptop-code"></i> Creative & Office</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Canva (Content Design)</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 90%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Microsoft PowerPoint</span>
+                                    <span>88%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 88%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Basic Microsoft Office</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 80%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Soft Skills & Communication -->
+                    <div class="skills-category glass-panel" id="skills-cat-soft">
+                        <h3><i class="fa-solid fa-comments"></i> Communication</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Public Speaking</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Komunikasi Interpersonal</span>
+                                    <span>87%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 87%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Teamwork / Kolaborasi</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 90%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Problem Solving & Management -->
+                    <div class="skills-category glass-panel" id="skills-cat-mgmt">
+                        <h3><i class="fa-solid fa-brain"></i> Management</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Problem Solving</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 80%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Time Management</span>
+                                    <span>82%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 82%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="section-container">
+                <div class="section-header text-center reveal">
+                    <span class="sub-heading">Contact Me</span>
+                    <h2>Hubungi Saya</h2>
+                    <div class="heading-line"></div>
+                    <p class="section-desc">Mari berkolaborasi! Jangan ragu untuk menghubungi saya untuk peluang magang atau berdiskusi.</p>
+                </div>
+
+                <div class="contact-grid">
+                    
+                    <!-- Direct Contact Cards -->
+                    <div class="contact-info reveal" id="contact-info-cards">
+                        <div class="contact-card-item glass-panel">
+                            <div class="contact-card-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="contact-card-details">
+                                <h3>Email</h3>
+                                <p><a href="mailto:nadzwaaulia9@gmail.com" class="contact-link">nadzwaaulia9@gmail.com</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card-item glass-panel">
+                            <div class="contact-card-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="contact-card-details">
+                                <h3>No. Telepon / WhatsApp</h3>
+                                <p><a href="https://wa.me/6285892743283" target="_blank" class="contact-link">+62 858-9274-3283</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card-item glass-panel">
+                            <div class="contact-card-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="contact-card-details">
+                                <h3>Lokasi</h3>
+                                <p>Jakarta, Indonesia</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-wrapper glass-panel reveal" id="contact-form-panel">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Nama Lengkap</label>
+                                    <input type="text" id="name" name="name" required placeholder="Masukkan nama Anda">
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email</label>
+                                    <input type="email" id="email" name="email" required placeholder="Masukkan email Anda">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subjek</label>
+                                <input type="text" id="subject" name="subject" required placeholder="Contoh: Tawaran Magang - [Perusahaan]">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Pesan</label>
+                                <textarea id="message" name="message" rows="5" required placeholder="Tuliskan pesan Anda di sini..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-submit" id="btn-submit-form">
+                                Kirim Pesan <i class="fa-regular fa-paper-plane"></i>
+                            </button>
+                            <div id="form-status-message" class="form-status" style="display: none;"></div>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#home" class="logo"><span class="logo-accent">✿</span> Nadzwa Aulia</a>
+                <p>Membantu mewujudkan kombinasi teknologi, desain, dan komunikasi yang harmonis.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Nadzwa Aulia. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="mailto:nadzwaaulia9@gmail.com" title="Email"><i class="fa-regular fa-envelope"></i></a>
+                    <a href="https://wa.me/6285892743283" target="_blank" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
